@@ -1,0 +1,1 @@
+# Síntesis de la metodología seguida para el montaje
