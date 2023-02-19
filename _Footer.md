@@ -1,7 +1,7 @@
 # **_INTEGRANTES_**
-Nicolas Santiago Alonso Torres
+### Nicolas Santiago Alonso Torres
 
-Nicolas David Rincon Canon
+### Nicolas David Rincon Canon
 
 Juan Pablo Mateus Pardo
 
