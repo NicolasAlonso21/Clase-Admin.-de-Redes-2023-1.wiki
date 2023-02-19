@@ -1,6 +1,9 @@
 # Síntesis de la metodología seguida para el montaje
 En este laboratorio recordaremos los conceptos relacionados con redes LAN y IPv4, se construirán redes LAN-WAN basadas en IPv4 utilizando subnetting-VLSM.
 Se implemento los protocolos de enrutamiento EIGRP/OSPF, además de esto se configuro el servicio informático basado en HTTP para contenidos Web y el servicio DNS.
+## Materiales
+* 1 Pc
+* Cisco Packet tracert
 # Configuración y verificación de la topología 
 # Resultados de configuración y verificación de la topología
 # Preguntas y respuestas del proceso 
