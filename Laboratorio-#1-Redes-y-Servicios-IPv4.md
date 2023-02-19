@@ -7,6 +7,8 @@ Se implemento los protocolos de enrutamiento EIGRP/OSPF, además de esto se conf
 # Configuración y verificación de la topología 
 Para este laboratorio se realizo el montaje de la siguiente topología.
 
+Está topología nos fue dada en la guía de laboratorio.
+
 # Resultados de configuración y verificación de la topología
 # Preguntas y respuestas del proceso 
 # Resultados y análisis
