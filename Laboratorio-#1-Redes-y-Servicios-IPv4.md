@@ -1,2 +1,4 @@
 # Síntesis de la metodología seguida para el montaje
-# configuración y verificación de la topología 
+# Configuración y verificación de la topología 
+# Resultados de configuración y verificación 
+de funcionamiento de la topología
