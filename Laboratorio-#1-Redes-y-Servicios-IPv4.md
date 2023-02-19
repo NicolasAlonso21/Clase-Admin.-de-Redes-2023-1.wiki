@@ -3,7 +3,8 @@ En este laboratorio recordaremos los conceptos relacionados con redes LAN y IPv4
 Se implemento los protocolos de enrutamiento EIGRP/OSPF, además de esto se configuro el servicio informático basado en HTTP para contenidos Web y el servicio DNS.
 ## Materiales
 * 1 Pc
-* Cisco Packet tracert
+* Cisco Packet tracer
+
 # Configuración y verificación de la topología 
 # Resultados de configuración y verificación de la topología
 # Preguntas y respuestas del proceso 
