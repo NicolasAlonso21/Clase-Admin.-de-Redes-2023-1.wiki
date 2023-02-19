@@ -3,7 +3,7 @@
 
 ### Nicolas David Rincon Canon
 
-Juan Pablo Mateus Pardo
+### Juan Pablo Mateus Pardo
 
 # **_LINK VIDEO_**
 
