@@ -7,13 +7,13 @@ Juan Pablo Mateus Pardo
 
 # **_VIDEO_**
 
-# Síntesis de la metodología seguida para el montaje
+# **_Síntesis de la metodología seguida para el montaje_**
 En este laboratorio recordaremos los conceptos relacionados con redes LAN y IPv4, se construirán redes LAN-WAN basadas en IPv4 utilizando subnetting-VLSM.
 Se implemento los protocolos de enrutamiento EIGRP/OSPF, además de esto se configuro el servicio informático basado en HTTP para contenidos Web y el servicio DNS.
 ## Materiales
 * 1 Pc
 * Cisco Packet tracer
-# Configuración y verificación de la topología 
+# **_Configuración y verificación de la topología _**
 Para este laboratorio se realizo el montaje de la siguiente topología.
 
 Dentro del Cisco packet tracer, empleamos.
@@ -27,21 +27,21 @@ Dentro del Cisco packet tracer, empleamos.
 Está topología nos fue dada en la guía de laboratorio.
 En la topología que se obtienen dos intranets, con una de las zonas que vemos similar o se asemeja al internet (zona superior) y otra zona (superior izquierda) es desmilitarizada junto con un  servidor web.
 
-# Resultados de configuración y verificación de la topología
+# **_Resultados de configuración y verificación de la topología_**
 Como resultado de la topología montada y como anteriormente ya fue explicada, se logra demostrar que; la comunicación entre paquetes de datos es totalmente correcta, funcionando la inter e intra vlan, mostrando que la comunicación entre paquetes que tienen la misma vlan es satisfactoriamente correcta lo cual significa que hay un excelente relacionamiento intra vlan.
 
 Ahora si relacionamos dos pc's de vlans distintas obtenemos que el flujo de paquetes es correctamente correspondido con éxito, tenemos que la comunicación inter vlan es correcta. 
 
 En cuanto a los routers 
-# Preguntas y respuestas del proceso
+# **_Preguntas y respuestas del proceso_**
 1.¿Se requiere asignación dinámica y/o estática?¿Dónde?¿Traducción de direcciones de forma dinámica y/o estático y/o por puertos? ¿En qué terminales se deben configurar los servicios requeridos?
 
 2.¿Dónde se deben ubicar los ACLs?
 
 3.¿En qué interfaces se deben configurar OSPF o EIGRP (no RIP) y/o rutas estáticas?
 
-# Resultados y análisis
-# Retos presentados
+# **_Resultados y análisis_**
+# _**Retos presentados**_
 # **_Conclusiones_**
 # _**Recomendaciones y Referencias**_
 * https://www.cisco.com/c/en/us/td/docs/routers/access/800M/software/800MSCG/IP_IP_Services.html?bookSearch=true 
