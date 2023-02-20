@@ -37,6 +37,7 @@ En la topología que se obtienen dos intranets, con una de las zonas que vemos s
 
 # **_Resultados de configuración y verificación de la topología_**
 Como resultado de la topología montada y como anteriormente ya fue explicada, se logra demostrar que; la comunicación entre paquetes de datos es totalmente correcta, funcionando la inter e intra vlan, mostrando que la comunicación entre paquetes que tienen la misma vlan es satisfactoriamente correcta lo cual significa que hay un excelente relacionamiento intra vlan.
+![imag1.png](https://i.postimg.cc/htSdgv2j/imag1.png)](https://postimg.cc/1fjtrmhh))
 
 Ahora, si relacionamos dos PC's de vlans distintas obtenemos que el flujo de paquetes es correctamente correspondido con éxito, tenemos que la comunicación inter vlan es correcta. 
 
