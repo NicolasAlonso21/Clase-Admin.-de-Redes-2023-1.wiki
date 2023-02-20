@@ -44,4 +44,7 @@ En cuanto a los routers
 # Retos presentados
 # Conclusiones
 # Recomendaciones y Referencias
+* https://www.cisco.com/c/en/us/td/docs/routers/access/800M/software/800MSCG/IP_IP_Services.html?bookSearch=true 
+
+* https://www.cisco.com/c/en/us/support/docs/security/ios-firewall/23602-confaccesslists.html#req
 # Vídeo 
