@@ -61,7 +61,7 @@ La EIGRP fue utilizada en los routers en este laboratorio, esto con el fin de fa
 # **_Resultados y análisis_**
 # _**Retos presentados**_
 
-Para este laboratorio fue un reto necesario recordar los temas vistos el semestre pasado en comunicación de redes, mas que todo el tema de subneteo y sus tablas, tambien investigar sobre la asignación dinámica y estática y profundizar un poco más sobre el tema de access list para identificar en que lugar se debe ubicar.
+Para este laboratorio fue un reto necesario recordar los temas vistos el semestre pasado en comunicación de redes, más que todo el tema de subneteo y sus tablas, también investigar sobre la asignación dinámica y estática y profundizar un poco más sobre el tema de access list para identificar en que lugar se debe ubicar.
 # **_Conclusiones_**
 # _**Recomendaciones y Referencias**_
 * https://www.cisco.com/c/en/us/td/docs/routers/access/800M/software/800MSCG/IP_IP_Services.html?bookSearch=true 
