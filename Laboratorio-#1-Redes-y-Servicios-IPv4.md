@@ -20,14 +20,14 @@ Se implemento los protocolos de enrutamiento EIGRP/OSPF, además de esto se conf
 * 1 Pc
 * Cisco Packet tracer
 # **_Configuración y verificación de la topología_**
-Para este laboratorio se realizo el montaje de la siguiente topología.
+Para este laboratorio fue necesario agregar todos los componentes solicitados en la guia del laboratorio 1 en packet tracer.
 
-Dentro del Cisco packet tracer, empleamos.
-* PC's
-* Routers
-* Switch's
-* Multilayer switch 
-* Servidores
+Dentro del Cisco packet tracer, empleamos los siguientes componentes.
+* 8 PC
+* 6 Routers (2811-con tarjetas WIC-2T)
+* 6 Switches (2960)
+* Multilayer switch (3650)
+* 3 Servidores
 
 
 Está topología nos fue dada en la guía de laboratorio.
