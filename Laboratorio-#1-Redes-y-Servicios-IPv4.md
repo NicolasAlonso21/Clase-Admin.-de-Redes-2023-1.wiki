@@ -7,6 +7,14 @@ Se implemento los protocolos de enrutamiento EIGRP/OSPF, además de esto se conf
 # Configuración y verificación de la topología 
 Para este laboratorio se realizo el montaje de la siguiente topología.
 
+Dentro del Cisco packet tracer, empleamos.
+* PC's
+* Routers
+* Switch's
+* Multilayer switch 
+* Servidores
+
+
 Está topología nos fue dada en la guía de laboratorio.
 En la topología que se obtienen dos intranets, con una de las zonas que vemos similar o se asemeja al internet (zona superior) y otra zona (superior izquierda) es desmilitarizada junto con un  servidor web.
 
