@@ -24,8 +24,10 @@ Como resultado de la topología montada y como anteriormente ya fue explicada, s
 Ahora si relacionamos dos pc's de vlans distintas obtenemos que el flujo de paquetes es correctamente correspondido con éxito, tenemos que la comunicación inter vlan es correcta. 
 
 En cuanto a los routers 
-# Preguntas y respuestas del proceso 
-# Resultados y análisis
+# Preguntas y respuestas del proceso
+1. . ¿Se requiere asignación dinámica y/o estática?¿Dónde?¿Traducción de direcciones de forma dinámica 
+
+y/o estático y/o por puertos? ¿En qué terminales se deben configurar los servicios requeridos?# Resultados y análisis
 # Retos presentados
 # Conclusiones
 # Recomendaciones y Referencias
