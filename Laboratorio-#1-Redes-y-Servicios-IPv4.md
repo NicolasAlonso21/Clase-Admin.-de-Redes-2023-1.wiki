@@ -31,8 +31,7 @@ En cuanto a los routers
 
 3.¿En qué interfaces se deben configurar OSPF o EIGRP (no RIP) y/o rutas estáticas?
 
-4. 
-estáticas# Resultados y análisis
+# Resultados y análisis
 # Retos presentados
 # Conclusiones
 # Recomendaciones y Referencias
