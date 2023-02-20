@@ -13,7 +13,7 @@ Se implemento los protocolos de enrutamiento EIGRP/OSPF, además de esto se conf
 ## Materiales
 * 1 Pc
 * Cisco Packet tracer
-# **_Configuración y verificación de la topología _**
+# **_Configuración y verificación de la topología_**
 Para este laboratorio se realizo el montaje de la siguiente topología.
 
 Dentro del Cisco packet tracer, empleamos.
