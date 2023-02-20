@@ -46,12 +46,12 @@ En cuanto a los routers
 Para la estructura trabajada optamos por utilizar la asignacion dinamica (NAT) para los nodos terminales ya que se decidio que las IPs publicas fueran grandes, además en cuyo caso que un nodo terminal (PC) no este usando internet su IP publica quedara libre, permitiendo el acceso a otro PC.
 Se utiliza NAT estático para la DMZ ya que para los servidorees es importante conocer su IP facilmente.
 
-2.¿Dónde se deben ubicar los ACLs?
+### 2.¿Dónde se deben ubicar los ACLs?
 
 Antes que nada es importante aclarar que los access list permiten crear permisos para permitir o denegar el acceso a un protocolo, redes o paquetes; para esto existen dos tipos, la primera se denomina como INBOUND y OUTBOUND.
 Es necesario asignar el access list a la interfaz de las vlans para que se aplique a los PCs.
 
-3.¿En qué interfaces se deben configurar OSPF o EIGRP (no RIP) y/o rutas estáticas?
+### 3.¿En qué interfaces se deben configurar OSPF o EIGRP (no RIP) y/o rutas estáticas?
 
 # **_Resultados y análisis_**
 # _**Retos presentados**_
