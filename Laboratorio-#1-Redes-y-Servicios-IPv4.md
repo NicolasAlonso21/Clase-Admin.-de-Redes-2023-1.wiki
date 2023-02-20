@@ -7,6 +7,12 @@ Juan Pablo Mateus Pardo
 
 # **_VIDEO_**
 
+# **_TOPOLOGIA_**
+
+Para la ejecución del primer laboratorio de administración de redes fue necesario seguir la misma topologia dada por el profesor en donde es facil de identificar una DMZ con 2 servidores, una zona WAN  y 2 intranets. Gracias a esto pudimos obtener la siguiente topologia.
+
+![image](https://user-images.githubusercontent.com/78219039/220161838-d0f1b131-c235-4680-a918-1bb2a2d4d649.png)
+
 # **_Síntesis de la metodología seguida para el montaje_**
 En este laboratorio recordaremos los conceptos relacionados con redes LAN y IPv4, se construirán redes LAN-WAN basadas en IPv4 utilizando subnetting-VLSM.
 Se implemento los protocolos de enrutamiento EIGRP/OSPF, además de esto se configuro el servicio informático basado en HTTP para contenidos Web y el servicio DNS.
