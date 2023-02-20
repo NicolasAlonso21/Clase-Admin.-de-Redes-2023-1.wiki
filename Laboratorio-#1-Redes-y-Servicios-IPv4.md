@@ -1,3 +1,12 @@
+# **_INTEGRANTES_**
+Nicolas Santiago Alonso Torres
+
+Nicolas David Rincon Canon
+
+Juan Pablo Mateus Pardo
+
+# **_VIDEO_**
+
 # Síntesis de la metodología seguida para el montaje
 En este laboratorio recordaremos los conceptos relacionados con redes LAN y IPv4, se construirán redes LAN-WAN basadas en IPv4 utilizando subnetting-VLSM.
 Se implemento los protocolos de enrutamiento EIGRP/OSPF, además de esto se configuro el servicio informático basado en HTTP para contenidos Web y el servicio DNS.
