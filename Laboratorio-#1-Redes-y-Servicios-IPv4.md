@@ -25,8 +25,14 @@ Ahora si relacionamos dos pc's de vlans distintas obtenemos que el flujo de paqu
 
 En cuanto a los routers 
 # Preguntas y respuestas del proceso
-1. . ¿Se requiere asignación dinámica y/o estática?¿Dónde?¿Traducción de direcciones de forma dinámica y/o estático y/o por puertos? ¿En qué terminales se deben configurar los servicios requeridos?
-# Resultados y análisis
+1.¿Se requiere asignación dinámica y/o estática?¿Dónde?¿Traducción de direcciones de forma dinámica y/o estático y/o por puertos? ¿En qué terminales se deben configurar los servicios requeridos?
+
+2.¿Dónde se deben ubicar los ACLs?
+
+3.¿En qué interfaces se deben configurar OSPF o EIGRP (no RIP) y/o rutas estáticas?
+
+4. 
+estáticas# Resultados y análisis
 # Retos presentados
 # Conclusiones
 # Recomendaciones y Referencias
