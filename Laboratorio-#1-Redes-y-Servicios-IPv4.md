@@ -8,8 +8,14 @@ Se implemento los protocolos de enrutamiento EIGRP/OSPF, además de esto se conf
 Para este laboratorio se realizo el montaje de la siguiente topología.
 
 Está topología nos fue dada en la guía de laboratorio.
+En la topología que se obtienen dos intranets, con una de las zonas que vemos similar o se asemeja al internet (zona superior) y otra zona (superior izquierda) es desmilitarizada junto con un  servidor web.
 
 # Resultados de configuración y verificación de la topología
+Como resultado de la topología montada y como anteriormente ya fue explicada, se logra demostrar que; la comunicación entre paquetes de datos es totalmente correcta, funcionando la inter e intra vlan, mostrando que la comunicación entre paquetes que tienen la misma vlan es satisfactoriamente correcta lo cual significa que hay un excelente relacionamiento intra vlan.
+
+Ahora si relacionamos dos pc's de vlans distintas obtenemos que el flujo de paquetes es correctamente correspondido con éxito, tenemos que la comunicación inter vlan es correcta. 
+
+En cuanto a los routers 
 # Preguntas y respuestas del proceso 
 # Resultados y análisis
 # Retos presentados
