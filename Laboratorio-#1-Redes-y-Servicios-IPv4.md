@@ -60,9 +60,10 @@ Como resultado de la topología montada y como anteriormente ya fue explicada, s
 
 Ahora, si relacionamos dos PC's de vlans distintas obtenemos que el flujo de paquetes es correctamente correspondido con éxito, tenemos que la comunicación inter vlan es correcta. 
 
-### Router R1_BOG
+### VLANS Router R1_BOG
 ![image](https://user-images.githubusercontent.com/78420439/220227622-6d7cd5f5-df55-4e36-9c1c-7296cecbc4bc.png)
 
+### VLANS Router R1_ESP
 
 
  
