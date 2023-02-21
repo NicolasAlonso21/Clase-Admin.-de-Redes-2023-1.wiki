@@ -6,6 +6,7 @@ Nicolas David Rincon Canon
 Juan Pablo Mateus Pardo
 
 # **_VIDEO_**
+https://youtu.be/1K8tOqzqi5E
 
 # **_TOPOLOGÍA_**
 
