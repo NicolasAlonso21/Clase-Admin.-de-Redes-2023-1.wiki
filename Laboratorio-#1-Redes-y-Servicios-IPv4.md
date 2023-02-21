@@ -101,7 +101,7 @@ Es necesario asignar el access list a la interfaz de las vlans para que se apliq
 La OSPF y la EIGRP son protocolos de enrutamiento modernos basados en Link-State y Distance vector dual, algoritmos muy usados actualmente.
 La EIGRP fue utilizada en los routers en este laboratorio, esto con el fin de facilidad en la configuración de los routers y por su rápida convergencia.
 
-# **_Resultados y análisis_**
+
 # _**Retos presentados**_
 
 Para este laboratorio fue un reto necesario recordar los temas vistos el semestre pasado en comunicación de redes, más que todo el tema de subneteo y sus tablas, también investigar sobre la asignación dinámica y estática y profundizar un poco más sobre el tema de access list para identificar en que lugar se debe ubicar.
