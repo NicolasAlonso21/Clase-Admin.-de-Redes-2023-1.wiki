@@ -64,6 +64,8 @@ Ahora, si relacionamos dos PC's de vlans distintas obtenemos que el flujo de paq
 ![image](https://user-images.githubusercontent.com/78420439/220227622-6d7cd5f5-df55-4e36-9c1c-7296cecbc4bc.png)
 
 ### VLANS Router R1_ESP
+![image](https://user-images.githubusercontent.com/78420439/220228526-65a6fb45-2c4b-4284-a8ae-7129b74a3219.png)
+
 
 
  
