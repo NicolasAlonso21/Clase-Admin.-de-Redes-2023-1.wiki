@@ -37,6 +37,7 @@ En la topología que se obtienen dos intranets, con una de las zonas que vemos s
 
 Se procedio a realizar la configuración de los routers R1_ESP y R1_BOG.
 ![img-2.jpg](https://i.postimg.cc/rwfZrrHd/img-2.jpg)]
+![img-3.jpg](https://i.postimg.cc/kGhDSwW1/img-3.jpg)]
 Se configuraron junto con un protocolo NAT dinámico, junto con sus rangos de ip, además de las access list que se necesitaron para su correcto funcionamiento.
 
 
