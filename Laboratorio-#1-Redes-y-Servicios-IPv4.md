@@ -81,7 +81,7 @@ Ahora, si relacionamos dos PC's de vlans distintas obtenemos que el flujo de paq
 
 
 
-Al utilizar una lista de acceso en modo de entrada en Packet Tracer, se observó que los paquetes no son permitidos a través de la interfaz "inside" de la red interna, lo que provoca una respuesta de "HOST UNREACHABLE". Cuando un PC intenta acceder al servidor a través de los puertos 80/443, reenvía la solicitud, mientras que en el caso del ping, que está permitido, el router enruta la solicitud ICMP de manera similar a como lo haría con una solicitud a los puertos 443/80 si no hubiera una lista de acceso. En conclusión, los routers son dispositivos de capa 3 que facilitan la gestión de redes informáticas.
+Al utilizar una lista de acceso en modo de entrada en Packet Tracer, se observó que los paquetes no son permitidos a través de la interfaz "inside" de la red interna, lo que provoca una respuesta de "HOST UNREACHABLE" ( el host al que intenta hacer ping está inactivo o no está funcionando en la red). Cuando un PC intenta acceder al servidor a través de los puertos 80/443, reenvía la solicitud, mientras que en el caso del ping, que está permitido, el router enruta la solicitud ICMP de manera similar a como lo haría con una solicitud a los puertos 443/80 si no hubiera una lista de acceso. En conclusión, los routers son dispositivos de capa 3 que facilitan la gestión de redes informáticas.
 
 
 
