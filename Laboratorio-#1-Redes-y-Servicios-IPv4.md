@@ -46,6 +46,13 @@ Se necesito implementar protocolos de enrutamiento dinámicos, en los cuales pod
 
 ![img-4.jpg](https://i.postimg.cc/gJhPss9t/img-4.jpg)]
 
+### Access list y otros
+Para aclarar y que no haya confusiones; access list es una serie de comandos del IOS que controlan si un router reenvía o descarta paquetes según la información que se encuentra en el encabezado del paquete.
+
+![img-5.jpg](https://i.postimg.cc/7hs8YWS6/img-5.jpg)]
+
+El departamento de tecnología necesita bloquear ciertos protocolos HTTP inseguros y tecnologías web en la red de la empresa, por lo que se utilizó una lista de acceso en modo de entrada para restringir a los nodos terminales el envío de estas solicitudes. Además, esta configuración debe aplicarse al router de borde de la red interna.
+
 
 # **_Resultados de configuración y verificación de la topología_**
 Como resultado de la topología montada y como anteriormente ya fue explicada, se logra demostrar que; la comunicación entre paquetes de datos es totalmente correcta, funcionando la inter e intra vlan, mostrando que la comunicación entre paquetes que tienen la misma vlan es satisfactoriamente correcta lo cual significa que hay un excelente relacionamiento intra vlan.
