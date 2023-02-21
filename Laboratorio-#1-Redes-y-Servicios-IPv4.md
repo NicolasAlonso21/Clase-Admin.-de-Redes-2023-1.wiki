@@ -99,6 +99,10 @@ La EIGRP fue utilizada en los routers en este laboratorio, esto con el fin de fa
 
 Para este laboratorio fue un reto necesario recordar los temas vistos el semestre pasado en comunicación de redes, más que todo el tema de subneteo y sus tablas, también investigar sobre la asignación dinámica y estática y profundizar un poco más sobre el tema de access list para identificar en que lugar se debe ubicar.
 # **_Conclusiones_**
+
+En el laboratorio se llegó a la conclusión de que uno de los retos más complicados fue retomar, repasar y aprender más sobre los temas vistos en comunicación de redes del semestre pasado, además de investigar por nuestra cuenta los temas vistos en estos días con el fin de profundizar más el conocimiento adquirido, pero gracias a esto podemos decir que nos sentimos más preparados para retomar estos temas.
+La toma de decisiones entre los integrantes del grupo es una de las capacidades como ingenieros que logramos afianzar en este laboratorio.  
+
 # _**Recomendaciones y Referencias**_
 * https://www.cisco.com/c/en/us/td/docs/routers/access/800M/software/800MSCG/IP_IP_Services.html?bookSearch=true 
 
