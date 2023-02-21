@@ -66,6 +66,14 @@ Ahora, si relacionamos dos PC's de vlans distintas obtenemos que el flujo de paq
 ### VLANS Router R1_ESP
 ![image](https://user-images.githubusercontent.com/78420439/220228526-65a6fb45-2c4b-4284-a8ae-7129b74a3219.png)
 
+### Switches (esto se repite en los demás)
+![image](https://user-images.githubusercontent.com/78420439/220229008-66f9727a-2f12-4beb-9dd7-ccdcc15f8237.png)
+### Pc
+![image](https://user-images.githubusercontent.com/78420439/220229191-40f12272-a5c2-4ac9-a870-ed029676efaf.png)
+### Server
+![image](https://user-images.githubusercontent.com/78420439/220229496-ff71e86a-da60-427f-9485-7af1ce94ccd4.png)
+
+
 
 
  
@@ -91,10 +99,6 @@ La EIGRP fue utilizada en los routers en este laboratorio, esto con el fin de fa
 
 Para este laboratorio fue un reto necesario recordar los temas vistos el semestre pasado en comunicación de redes, más que todo el tema de subneteo y sus tablas, también investigar sobre la asignación dinámica y estática y profundizar un poco más sobre el tema de access list para identificar en que lugar se debe ubicar.
 # **_Conclusiones_**
-
-Para este laboratorio se llegó a la conclusión de que se pudo retomar, repasar y aprender más sobre los temas vistos en comunicación de redes del semestre pasado, además de investigar por nuestra cuenta los temas vistos en estos días, con el fin de profundizar más el conocimiento adquirido.
-La toma de decisiones entre los integrantes del grupo es una de las capacidades como ingenieros que logramos afianzar en este laboratorio.  
-
 # _**Recomendaciones y Referencias**_
 * https://www.cisco.com/c/en/us/td/docs/routers/access/800M/software/800MSCG/IP_IP_Services.html?bookSearch=true 
 
