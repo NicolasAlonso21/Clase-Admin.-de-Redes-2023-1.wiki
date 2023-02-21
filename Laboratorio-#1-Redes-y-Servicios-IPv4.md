@@ -35,9 +35,9 @@ Dentro del Cisco packet tracer, empleamos los siguientes componentes.
 Esta topología nos fue dada en la guía de laboratorio.
 En la topología que se obtienen dos intranets, con una de las zonas que vemos similar o se asemeja al internet (zona superior) y otra zona (superior izquierda) es desmilitarizada junto con un  servidor web.
 
-Se procedio a realizar la configuración de router de R1_ESP.
+Se procedio a realizar la configuración de los routers R1_ESP y R1_BOG.
 ![img-2.jpg](https://i.postimg.cc/rwfZrrHd/img-2.jpg)]
-
+Se configuraron junto con un protocolo NAT dinámico, junto con sus rangos de ip, además de las access list que se necesitaron para su correcto funcionamiento.
 
 
 # **_Resultados de configuración y verificación de la topología_**
