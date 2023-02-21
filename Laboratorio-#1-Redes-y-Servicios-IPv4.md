@@ -35,6 +35,11 @@ Dentro del Cisco packet tracer, empleamos los siguientes componentes.
 Esta topología nos fue dada en la guía de laboratorio.
 En la topología que se obtienen dos intranets, con una de las zonas que vemos similar o se asemeja al internet (zona superior) y otra zona (superior izquierda) es desmilitarizada junto con un  servidor web.
 
+Se procedio a realizar la configuración de router de R1_ESP.
+![img-2.jpg](https://i.postimg.cc/rwfZrrHd/img-2.jpg)]
+
+
+
 # **_Resultados de configuración y verificación de la topología_**
 Como resultado de la topología montada y como anteriormente ya fue explicada, se logra demostrar que; la comunicación entre paquetes de datos es totalmente correcta, funcionando la inter e intra vlan, mostrando que la comunicación entre paquetes que tienen la misma vlan es satisfactoriamente correcta lo cual significa que hay un excelente relacionamiento intra vlan.
 ![imag1.png](https://i.postimg.cc/htSdgv2j/imag1.png)
