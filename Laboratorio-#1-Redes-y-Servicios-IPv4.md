@@ -76,6 +76,9 @@ Ahora, si relacionamos dos PC's de vlans distintas obtenemos que el flujo de paq
 ![image](https://user-images.githubusercontent.com/78420439/220234950-b8f12613-5b6a-4901-82da-979c6aca3416.png)
 ### EIGRP de R1_BOG
 ![image](https://user-images.githubusercontent.com/78420439/220235221-8fc9c5ef-fbdf-49ea-816f-bbf3ea94f86c.png)
+### Access list R1_ESP
+![image](https://user-images.githubusercontent.com/78420439/220236661-ce9c411a-bc3a-42ca-8bf0-892fcd18808d.png)
+
 
 
 Al utilizar una lista de acceso en modo de entrada en Packet Tracer, se observó que los paquetes no son permitidos a través de la interfaz "inside" de la red interna, lo que provoca una respuesta de "HOST UNREACHABLE". Cuando un PC intenta acceder al servidor a través de los puertos 80/443, reenvía la solicitud, mientras que en el caso del ping, que está permitido, el router enruta la solicitud ICMP de manera similar a como lo haría con una solicitud a los puertos 443/80 si no hubiera una lista de acceso. En conclusión, los routers son dispositivos de capa 3 que facilitan la gestión de redes informáticas.
