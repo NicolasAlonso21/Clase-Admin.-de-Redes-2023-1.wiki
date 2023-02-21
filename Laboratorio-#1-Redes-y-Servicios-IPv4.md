@@ -41,7 +41,7 @@ Se procedio a realizar la configuración de los routers R1_ESP y R1_BOG.
 
 Se configuraron junto con un protocolo NAT dinámico, junto con sus rangos de ip, además de las access list que se necesitaron para su correcto funcionamiento.
 
-###Protocolos de enrutamiento.
+### Protocolos de enrutamiento.
 Se necesito implementar protocolos de enrutamiento dinámicos, en los cuales podíamos elegir dos de ellos, OSPF o EIGRP; en este caso nosotros optamos por elegir el protocolo EIGRP, que usa un algoritmo distinto. Es un algoritmo dual de convergencia rápida, este algoritmo usa solo una IP multicast para enviar sus tablas de enrutamiento a sus vecinos y es capaz de elegir interfaces de redundancia para balancear la carga en la red.
 
 ![img-4.jpg](https://i.postimg.cc/gJhPss9t/img-4.jpg)]
